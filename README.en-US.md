@@ -1,0 +1,4 @@
+
+
+# Expression2Sql
+Expression2Sql is an open-source project that parses Expression trees into Transact-SQL. It is simple and intuitive, allowing you to get started in just a few minutes. Since I designed Expression2Sql to closely follow the syntax and semantics of Transact-SQL, anyone familiar with basic T-SQL syntax can quickly start coding, significantly reducing (or even eliminating) the learning cost for Expression2Sql. Features include object-oriented operations, fluent chain programming, flexible SQL assembly, parameterized assignment, SQL injection prevention, multi-database support, and highly formatted SQL string generation. Advantage A, Advantage B, Advantage C, Advantage... they are all waiting for you to discover! O(∩_∩)O~ The main use case for Expression2Sql is to integrate with third-party ORMs or native Ado.NET DbHelper utility classes, enabling object-oriented and expression-tree-based fluent programming.
